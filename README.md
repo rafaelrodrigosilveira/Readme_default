@@ -4,6 +4,7 @@
 ![Badge](https://img.shields.io/static/v1?label=Licença&message=MIT&color=blue&style=for-the-badge)
 ![Badge](https://img.shields.io/static/v1?label=Linguagem&message=Python&color=yellow&style=for-the-badge)
 ![Badge](https://img.shields.io/static/v1?label=Versão&message=0.1&color=blue&style=for-the-badge)
+![Badge](https://img.shields.io/static/v1?label=Atualiza%C3%A7%C3%A3o&message=23%2F12%2F2026&color=orange&style=for-the-badge)
 
 ## Índice
 
